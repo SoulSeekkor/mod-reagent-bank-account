@@ -1,4 +1,5 @@
 #include "ReagentBankAccount.h"
+#include "ObjectMgr.h"
 
 // Add player scripts
 class npc_reagent_banker_account : public CreatureScript
